@@ -7,8 +7,9 @@ App d'optimisation pour Windows 10 et 11, réservée à ceux qui l'ont gagnée e
 ## Débloquer Monarque
 
 1. Rejoins le [serveur Discord](https://discord.gg/3WshjDpuhB).
-2. Pendant un [live de Veyl!](https://www.tiktok.com/@veylfn1), gagne 5-0 ou envoie 50 roses. Tu reçois un rôle sur le serveur.
-3. Ouvre Monarque et connecte-toi avec Discord. L'app s'ouvre si tu as le rôle.
+2. Pendant un [live de Veyl!](https://www.tiktok.com/@veylfn1), gagne 5-0 ou envoie 50 roses.
+3. Ouvre un ticket sur le serveur Discord pour demander ton rôle.
+4. Une fois le rôle reçu, ouvre Monarque et connecte-toi avec Discord.
 
 ## Télécharger
 
@@ -52,7 +53,7 @@ L'app se connecte à GitHub une fois par jour pour chercher une nouvelle version
 
 ## English
 
-Monarque is an optimization app for Windows 10 and 11, reserved for people who earned it on Veyl!'s streams. To unlock it, join the [Discord server](https://discord.gg/3WshjDpuhB), win 5-0 or send 50 roses on stream to get a role, then sign in with Discord in the app. Most people should pick `Monarque-Setup.exe` from the [latest release](https://github.com/axl01mng/Monarque-app/releases/latest). The app is not signed, so Windows may show a warning. Every setting it changes can be undone, even while the app is locked.
+Monarque is an optimization app for Windows 10 and 11, reserved for people who earned it on Veyl!'s streams. To unlock it, join the [Discord server](https://discord.gg/3WshjDpuhB), win 5-0 or send 50 roses on stream, open a ticket on the server to ask for your role, then sign in with Discord in the app. Most people should pick `Monarque-Setup.exe` from the [latest release](https://github.com/axl01mng/Monarque-app/releases/latest). The app is not signed, so Windows may show a warning. Every setting it changes can be undone, even while the app is locked.
 
 ## Composants utilisés
 
