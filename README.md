@@ -13,10 +13,9 @@ App d'optimisation pour Windows 10 et 11, réservée à ceux qui l'ont gagnée e
 
 ## Télécharger
 
-Dans la [dernière version](https://github.com/axl01mng/Monarque-app/releases/latest) :
+**[Télécharger Monarque](https://github.com/axl01mng/Monarque/releases/latest/download/Monarque-Setup.exe)**, puis ouvre `Monarque-Setup.exe`. Rien d'autre à installer, et les mises à jour se font en un clic.
 
-- **`Monarque-Setup.exe`** : l'installateur, à choisir en général. Rien d'autre à installer, et les mises à jour se font en un clic.
-- **`Monarque.exe`** : l'app seule, sans installation. Il faut le [runtime .NET 10 Desktop](https://dotnet.microsoft.com/download/dotnet/10.0) (x64) et WebView2, déjà présent sur Windows 11.
+Le tuto d'installation est sur la page de la [dernière version](https://github.com/axl01mng/Monarque/releases/latest).
 
 L'app n'est pas signée : Windows peut afficher un avertissement au premier lancement.
 
@@ -53,7 +52,7 @@ L'app se connecte à GitHub une fois par jour pour chercher une nouvelle version
 
 ## English
 
-Monarque is an optimization app for Windows 10 and 11, reserved for people who earned it on Veyl!'s streams. To unlock it, join the [Discord server](https://discord.gg/3WshjDpuhB), win 5-0 or send 50 roses on stream, open a ticket in the server's `#acces-monarque` channel to ask for your role, then sign in with Discord in the app. Most people should pick `Monarque-Setup.exe` from the [latest release](https://github.com/axl01mng/Monarque-app/releases/latest). The app is not signed, so Windows may show a warning. Every setting it changes can be undone, even while the app is locked.
+Monarque is an optimization app for Windows 10 and 11, reserved for people who earned it on Veyl!'s streams. To unlock it, join the [Discord server](https://discord.gg/3WshjDpuhB), win 5-0 or send 50 roses on stream, open a ticket in the server's `#acces-monarque` channel to ask for your role, then sign in with Discord in the app. [Download Monarque](https://github.com/axl01mng/Monarque/releases/latest/download/Monarque-Setup.exe) and open `Monarque-Setup.exe`. The app is not signed, so Windows may show a warning. Every setting it changes can be undone, even while the app is locked.
 
 ## Composants utilisés
 
