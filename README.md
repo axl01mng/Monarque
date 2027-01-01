@@ -26,7 +26,7 @@ Les réglages qui demandent les droits administrateur ont été testés en mode 
 ## Ce qu'il y a dedans
 
 - **98 optimisations réversibles**, avec leur impact et leurs inconvénients. « Annuler tout » remet les valeurs d'origine, même si l'app est verrouillée.
-- **Un benchmark** qui note ton PC sur 10 en 30 secondes, et te dit quelle pièce changer en premier.
+- **Un benchmark** qui note ton PC sur 10 en 30 secondes, et te dit quelle pièce changer en premier. Il te guide aussi vers le réglage officiel qui pousse ta carte graphique, et mesure si ça marche.
 - **Les réglages de Fortnite** pour la compétition, d'après le [guide d'Epic Games](https://store.epicgames.com/news/fortnite-on-pc-best-settings-for-competitive-play-in-2026), avec un bouton pour reprendre les tiens et une alerte si une mise à jour les défait.
 - **Un avant / après** : Monarque compare tes parties et dit si un changement t'a vraiment fait gagner des FPS.
 - **Un overlay en jeu** et des rapports de parties : FPS, ping, températures, et les programmes qui font saccader tes jeux. Quatre styles, à placer où tu veux. Marche avec les jeux DirectX, Vulkan et OpenGL.
