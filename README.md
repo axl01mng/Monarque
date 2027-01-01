@@ -48,7 +48,7 @@ Les réglages qui demandent les droits administrateur ont été testés en mode 
 
 Tout reste sur ton PC. À la connexion avec Discord, Monarque lit ton pseudo, ton avatar, ta bannière, ton identifiant et tes rôles sur le serveur de Veyl!, rien d'autre. Il ne voit ni ton mot de passe, ni ton adresse mail, ni tes messages, et ne garde aucun accès à ton compte.
 
-L'app se connecte à GitHub une fois par jour pour chercher une nouvelle version. Tu peux le couper dans les Paramètres. Si tu affiches le ping dans l'overlay, elle interroge aussi les serveurs de Fortnite.
+L'app se connecte à GitHub une fois par jour pour chercher une nouvelle version. Tu peux le couper dans les Paramètres. Si tu affiches le ping dans l'overlay, elle interroge aussi les serveurs de Fortnite. Le test de connexion, quand tu le lances, échange jusqu'à 650 Mo avec le test de débit public de Cloudflare.
 
 ## English
 
